@@ -1,0 +1,15 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Java compiled files
+*.class
+out/
+target/
+
+# macOS
+.DS_Store
+
+# Build files
+build/
+.gradle/
